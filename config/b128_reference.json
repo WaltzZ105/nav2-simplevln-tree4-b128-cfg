@@ -1,0 +1,37 @@
+{
+  "accumulation": 8,
+  "dp": 4,
+  "execution_policy": "tree4_source8_order_b128_v2",
+  "extra_filler_per_step": 0,
+  "index": "7af585a2b79b209cfeeb44281971c84edc8602cf1064d83ffa5ea3c1b7830a0e",
+  "last_step_valid": 24,
+  "logical_global_batch": 128,
+  "micro": 4,
+  "model": "23b12388d6c5267dca955940f91696a01bc905d67ceb4acfc0f37f5569654913",
+  "optimizer": "replicated-adamw-v1",
+  "physical_global_batch": 128,
+  "recompute_layers": 12,
+  "run_mode": "full",
+  "schedule_i64le_sha256": "d7214bd29ee3ddc2c07b5a55b742de4b3f2fe3886e9aba1f0dfd18165bcdfd89",
+  "schema": "tree4-r2-q512-simplevln-r4-48-12-bf16-v1",
+  "smoke": false,
+  "source8_sha256": "805fe81395ccbbdf22993c2e809e6832b23d521aabe8fa17f1e34bc7b84bf5c7",
+  "steps": 22597,
+  "tuning": {
+    "alpha": 64,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "decay": "cosine",
+    "grad_clip": 1,
+    "lora_peak": 0.0001,
+    "min_lr": 0,
+    "name": "tree4-b128-r32-a64-lr100-head60-v2",
+    "projection_and_head_peak": 6e-05,
+    "rank": 32,
+    "targets": "24gdn_qkv+8q+8v",
+    "warmup": 75,
+    "weight_decay": 0.01
+  }
+}
