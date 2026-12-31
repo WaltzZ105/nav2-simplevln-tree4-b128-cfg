@@ -1,0 +1,36 @@
+{
+  "hf": {
+    "NOTICE.md": "6c4619bc46353757ac3571a3423368b97c313e082ab7e6cc5811922d2bfa1cec",
+    "assets.json": "80ffe04a99752e4f99d2aec62c999837fac710ef011b5b2e1caa6619d5e1bf33",
+    "check_habitat.py": "55d54b7f808c18bb55f9c15137b306c1e937b0ef42d121c2c213d04e6f89eebc",
+    "data.py": "08136b58e591d0606b7b398e46ad5e33a2540c6287f2aafd844f378e438b53fe",
+    "identity.py": "2b1d480abe7ecc56d409ec799b09fcc63365974f37e599ea5af4f4e5623b68fc",
+    "job.py": "56c79cdfc9b42f601650ee3947ad05b0932824e9ac670ae303e6ddb89e73e69e",
+    "measures.py": "bbfac7d18c7193ced89237e53a1a3d006588725f617069819b62c4208f780664",
+    "panel128.json": "2b8c088ab91ebde7865e2b9a634cb5a661c79e7194b1ef318c6aae63cb734a28",
+    "panel1839.json": "34768d450918b67bc440a536eecb88671c8d698659d638f3d8910eb0c46fc65b",
+    "panel640.json": "521878d6fec92d2e33fc0cfaef137348f6972d7335f7513b2471b9280315d790",
+    "results.py": "bc41ab7aaf6f8ed6115fd108afcf48322c2fac01c730c4b946200638f2910664",
+    "robotwin": "d333fced8554f496792349d26c8c44fa319db3b278cf7f2bf818ec62a1df4b17",
+    "run.py": "5bf0f667603b0ec200c0afcea401380b6c78d1dc1a48f9079f9d12f94935a189",
+    "runner.py": "65ff0412341e414b59fac08e869f6db8d85b435a1fbb345b0fb25971e7e906c5",
+    "trace_check.py": "813e7a0b3b08cd45d27a89bc9951f42c04088866104e154e67cfac88538b4b9a",
+    "vln_r2r.yaml": "cbe23e097260ea4a9bed2bf4ae76712fb9a9d74d743b6c921c38641d66fc6d1b"
+  },
+  "hku": {
+    "batch_plan.py": "06370fa731c0b7dc075ec07651aa4b094f04b32d59adff7c9edf51db77482439",
+    "config/peer_dp4.json": "2c73654d28df250f6d319b79e3f9f1e02630835fb2d32d7d80a90d10a3079da9",
+    "eval_server.py": "4fcb47b064e4fb4975ac7830cb57d6966d419301f41011dfc8ff57ca34a12169",
+    "rgb_transport.py": "af1d4b23b0aa86a98f669e4a9222ec75550f0ed4e8ddaf624b355f3f57045abf",
+    "settings.py": "481a9c965898258fb12c7f347214cae10fe6221a935aaf4ef71132eb5a27caab",
+    "training/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "training/cfg.py": "e4071336c306949c6eaf83e884522f02ceedbe43bc359aaffbc7251bf4f6419d",
+    "training/memory.py": "54f048aaf0c8d1728375ab9809869603fd3ce8695669d6e17813725b998e8126",
+    "training/peak_targets.py": "ff47e16311d81451916006c8d9b0946d63616455c8afdcaffa829e94a5c8b661",
+    "training/query_ids_512.npy": "dfc6b227ceab40ea006080da3dd59b93115788eb172c30303569a7060f3e5275",
+    "training/tree4_head.py": "013da55008a4aec82ebb2c49c5f0fe86048cd1f5a799be55a3c8009681c7553c",
+    "training/tree4_labels.py": "59a2d2aab855c303b2d4f67d7f923ea6d0a41abe16d93dd4e82a041043dbd196",
+    "tuning.py": "7611e8db5de3bb3424d45331b7f701e0826ced0d41b93994afab1f1d49c35aa9",
+    "visual_tokens.py": "0f37fe7dea5f2be999d7c27d18ba41e86dbbd3f8faca710c22ba0c2c8d287eae"
+  }
+}
